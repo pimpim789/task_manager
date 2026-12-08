@@ -3,18 +3,32 @@
         "id": 1,
         "title": "Виконати завдання",
         "isCompleted": false,
-        "deadline": "2026-09-28"
+        "deadline": "2026-09-28",
+        "createdAt": "2026-12-08 16:58:10",
+        "updatedAt": null
     },
     {
         "id": 2,
         "title": "ВИконати лабораторну 9",
         "isCompleted": true,
-        "deadline": "2026-10-20"
+        "deadline": "2026-10-20",
+        "createdAt": "2026-12-08 16:58:10",
+        "updatedAt": null
     },
     {
         "id": 3,
         "title": "Зробити завдання 5",
         "isCompleted": false,
-        "deadline": "2026-10-23"
+        "deadline": "2026-10-23",
+        "createdAt": "2026-12-08 16:58:10",
+        "updatedAt": null
+    },
+    {
+        "id": 4,
+        "title": "Виконати лабораторку 11",
+        "isCompleted": true,
+        "deadline": "2026-12-10",
+        "createdAt": "2026-12-08 16:58:10",
+        "updatedAt": "2026-12-08 16:59:00"
     }
 ]
