@@ -8,26 +8,28 @@ interface TaskStorageInterface
     /**
      * @return Task[]
      */
-    public function findAll(): array;
+    public function findAllByUser(int $userId, int $page = 1, int $perPage = 5): array;
 
-    public function findById(int $id): ?Task;
+    public function countByUser(int $userId): int;
+
+    public function countCompletedByUser(int $userId): int;
+
+    public function countOverdueByUser(int $userId): int;
+
+    public function findByIdAndUser(int $id, int $userId): ?Task;
 
     /**
      * @throws ValidationException
      */
-    public function add(string $title, ?string $deadline = null): Task;
+    public function add(int $userId, string $title, ?string $deadline = null): Task;
 
     /**
      * @throws TaskNotFoundException
      */
-    public function complete(int $id): bool;
+    public function complete(int $id, int $userId): bool;
 
     /**
      * @throws TaskNotFoundException
      */
-    public function delete(int $id): bool;
-
-    public function countCompleted(): int;
-
-    public function countOverdue(): int;
+    public function delete(int $id, int $userId): bool;
 }
